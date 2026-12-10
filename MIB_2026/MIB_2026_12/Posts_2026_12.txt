@@ -1,0 +1,10 @@
+=================================================================
+
+Rule 30 is the name of a very simple algorithm that produces very strange and chaotic pixel patterns. They resemble, for example, those on the shell of the venomous sea snail Conus textile. It was introduced by the great Stephen Wolfram in 1983, and it has possible applications as a random number generator and even in criptography.
+
+Technically, it is a type of elementary cellular automaton that uses the binary expression of the number 30 to decide the color of each pixel, based on the three pixels it has on top. This particular rule produces an aperiodic chaotic pattern, but also a perfectly periodic region at the left, which I highlight with a different color.
+
+Do it yourself! Source code: https://github.com/raimonluna/MathIsBeautiful/blob/main/MIB_2026/MIB_2026_12/MIB0071_Rule30.py
+
+=================================================================
+
