@@ -8,3 +8,13 @@ Do it yourself! Source code: https://github.com/raimonluna/MathIsBeautiful/blob/
 
 =================================================================
 
+This is one of the most ridiculous mathematical results I know: the optimal packing of 17 squares of side 1 inside a larger square. If you have 16 squares, the optimal packing is obvious, just place them in a 4x4 grid, and they will fit in a larger square of side 4. However, the smallest side that is able to contain 17 squares seems to be about 4.6755... in the shape you can see in the figure (found by John Bidwell in 1998).
+
+The code I used here does not perform an exhaustive search of possible packings, as this would be a way more serious mathematical problem. Instead, it uses an educated guess and then does the final fine tuning by autograd and the L-BGFS algorithm. In this case I have to admit that I did ask AI for advice, which was very useful since I didn't know about the separating axis theorem. This theorem comes in handy when trying to figure out if two squares are overlapping.
+
+Do it yourself! Source code: https://github.com/raimonluna/MathIsBeautiful/blob/main/MIB_2026/MIB_2026_12/MIB0072_SquarePacking.py
+
+=================================================================
+
+
+
