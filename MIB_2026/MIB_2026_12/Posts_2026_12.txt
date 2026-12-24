@@ -16,5 +16,10 @@ Do it yourself! Source code: https://github.com/raimonluna/MathIsBeautiful/blob/
 
 =================================================================
 
+Littlewood polynomials have only +1 or -1 as coefficients, and were studied by John Edensor Littlewood around 1966. For each degree n, you have 2^n independent polynomials. The picture above shows the 4,718,592 roots of the 262,144 polynomials of degree 18. They create a really cool fractal structure that resembles the Heighway dragon curve in some places, and even the Barnsley fern. The code uses the eigenvalues of the companion matrix to find all roots of the polynomials very fast.
+
+Do it yourself! Source code: https://github.com/raimonluna/MathIsBeautiful/blob/main/MIB_2026/MIB_2026_12/MIB0073_LittlewoodPolynomials.py
+
+=================================================================
 
 
