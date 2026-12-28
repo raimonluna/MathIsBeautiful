@@ -22,4 +22,12 @@ Do it yourself! Source code: https://github.com/raimonluna/MathIsBeautiful/blob/
 
 =================================================================
 
+The Abelian sandpile is yet another cellular automaton, this time trying to mimic how a stream of sand dropped on a surface topples around forming a pile. The rule is simple: each cell can hold up to three grains of salt, otherwise the excess sand falls towards the four neighbouring cells. This system was initially published by Per Bak, Chao Tang and Kurt Wiesenfeld in 1987. 
+
+This system became famous as it was the first dynamical system that was proven to show self-organized criticality. In other words, this system is attracted towards a critical state, where the correlations between different parts of the pattern diverge. This critical behavior is typical of second order phase transitions in condensed matter and statistical physics, but those typically require fine tuning of the system conditions. 
+
+Do it yourself! Source code: https://github.com/raimonluna/MathIsBeautiful/blob/main/MIB_2026/MIB_2026_12/MIB0074_AbelianSandpile.py
+
+=================================================================
+
 

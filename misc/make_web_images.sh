@@ -9,7 +9,7 @@ mkdir -p "$out_img"
 mkdir -p "$out_mov"
 
 # Save images in jpg format
-for f in "$in_path"/Images/MIB0068*.png; do
+for f in "$in_path"/Images/MIB007*.png; do
     [ -e "$f" ] || continue
     filename=$(basename "$f")
     convert "$f" -resize 1024x "$out_img/${filename%.png}.jpg"
